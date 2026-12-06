@@ -42,6 +42,7 @@ _Paid:_
 ## On-set tools
 
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
+ * [Kling AI](https://kling.ai/) - Generative AI filmmaking studio for pre-visualization, multi-shot storyboards, reference-driven shot continuity, and motion control.
 
 ## Royalty-free music
 

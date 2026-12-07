@@ -60,6 +60,7 @@ _Paid:_
 
 ## Learning resources
 
+  * [DramaSo Script Templates](https://drama.so/features/script-templates) - Free browser-based 12pt Courier script template builder and watermark-free PDF templates for stage plays (Dramatists Guild format), Hollywood screenplays, and 9:16 vertical short dramas with `.fountain` export.
 _Blogs/Websites:_
  * [No Film School](http://nofilmschool.com/)
  * [Video Copilot](http://www.videocopilot.net/) - Visual effects tutorials, mostly for Adobe After Effects.

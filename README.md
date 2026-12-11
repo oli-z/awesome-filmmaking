@@ -63,6 +63,7 @@ _Paid:_
 _Blogs/Websites:_
  * [No Film School](http://nofilmschool.com/)
  * [Video Copilot](http://www.videocopilot.net/) - Visual effects tutorials, mostly for Adobe After Effects.
+ * [Pocket Film School](https://pocket-film-school.com/) - Free short lessons in cinematography, directing, editing and screenwriting, illustrated with colour palettes and shot lengths measured from real films.
  
 _YouTube channels:_
  * [Dave Dugdale](https://www.youtube.com/user/drumat5280)

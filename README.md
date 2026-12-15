@@ -41,6 +41,7 @@ _Paid:_
 
 ## On-set tools
 
+ * [BitMatch](https://bitmatchapp.github.io/) - Free, open-source Mac app for copying camera cards to multiple drives and verifying each backup.
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
 
 ## Royalty-free music

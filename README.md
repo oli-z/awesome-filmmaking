@@ -17,6 +17,7 @@ _Free:_
  * [Avid Media Composer First](http://www.avid.com/media-composer-first) - Free version of Avids Media Composer
  * [Blackmagic Design DaVinci Resolve](https://www.blackmagicdesign.com/de/products/davinciresolve) - Powerful color grading and editing software by Blackmagic Design, needs a lot of ressources.
  * [HitFilm Express](https://hitfilm.com/express) - Free version of HitFilm; limited, but perfect for beginners.
+ * [HueGauge LUT Creator](https://www.huegauge.com/tools/video-cinema/lut-creator-cube) - Browser tool for making LUTs from log or Rec.709 footage, exports .cube and .3dl. Only does color, not a full editor.
 
 _Paid:_
  * [Adobe Premiere Pro CC](http://www.adobe.com/de/products/premiere.html) - Powerful NLE by Adobe, part of Creative Cloud.

@@ -62,6 +62,7 @@ _Paid:_
 
 _Blogs/Websites:_
  * [No Film School](http://nofilmschool.com/)
+ * [Vibeframes](https://vibeframes.app/) - Free film-still search. Describe a shot by lighting, colour, framing or mood and get matching frames from films and trailers, each with its source clip.
  * [Video Copilot](http://www.videocopilot.net/) - Visual effects tutorials, mostly for Adobe After Effects.
  
 _YouTube channels:_

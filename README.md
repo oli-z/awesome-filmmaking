@@ -42,6 +42,7 @@ _Paid:_
 ## On-set tools
 
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
+ * [screenplay-kit](https://github.com/bozhouDev/screenplay-kit) - Open-source (MIT) deterministic screenplay parser (`.fdx`, `.fountain`, `.pdf`, `.txt`), PDF↔FDX converter, Hollywood 1/8th-page calculator, 4-color stripboard scheduler, Cast DOOD generator, CLI, MCP server, and offline browser inspector.
 
 ## Royalty-free music
 

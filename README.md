@@ -24,6 +24,7 @@ _Paid:_
  * [Avid Media Composer](https://www.avid.com/de/media-composer) - Industry-standard NLE by Avid.
  * [Catalyst Edit](http://www.sonycreativesoftware.com/de/catalystedit) - Editing software by Sony, former Sony Vegas.
  * [HitFilm Pro](https://hitfilm.com/pro) - Pro version of HitFilm, also includes compositing features.
+ * [Sharpy](https://sharpy.live) - AI video editor for Mac that makes the whole edit from your footage, with a reason for every cut. Runs on the Mac; needs an M4 or later.
 
 ## VFX software
 

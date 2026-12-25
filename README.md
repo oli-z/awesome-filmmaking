@@ -32,6 +32,7 @@ _Paid:_
  * [Blender](https://www.blender.org/) - Open source 3D software.
  * [Maya](https://www.autodesk.de/products/maya/overview) - Another 3D modelling and animation software by Autodesk.
  * [AnimKit](https://www.nasrtech.dev/animkit) - Maya animation toolkit (live tween, motion trails, pose library, Mixamo-to-Unreal retarget); an affordable animBot alternative with full Python source.
+ * [Seeli 3D Model to Video](https://seeli.ai/tools/3d-model-to-video) - Free, 100% client-side browser tool converting local GLB, OBJ (+MTL), or STL 3D files into 360-degree turntable MP4 videos with zero upload, no login, and no watermark.
 
 ### Compositing
  * [Adobe After Effects CC](http://www.adobe.com/de/products/aftereffects.html) - Layer-based compositing software, part of Creative Cloud.

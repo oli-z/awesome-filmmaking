@@ -42,6 +42,7 @@ _Paid:_
 ## On-set tools
 
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
+ * [VixWall Virtual Production LED Calculator](https://vixwall.com/tools/virtual-production-led-wall-calculator) - Free browser calculator for XR and ICVFX LED stage volumes: panel grids, 3840/7680 Hz refresh, moiré-safe talent distance, and 208V 3-phase power amps.
 
 ## Royalty-free music
 

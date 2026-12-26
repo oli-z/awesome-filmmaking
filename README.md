@@ -42,6 +42,7 @@ _Paid:_
 ## On-set tools
 
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
+ * [StoryTeardown](https://storyteardown.com/) - Shot list tool for checking planned framing, camera moves and sound cues between takes.
 
 ## Royalty-free music
 

@@ -35,6 +35,7 @@ _Paid:_
 
 ### Compositing
  * [Adobe After Effects CC](http://www.adobe.com/de/products/aftereffects.html) - Layer-based compositing software, part of Creative Cloud.
+ * [AnimCut](https://animcut.com/number-counter-animation-maker) - Free browser-based motion graphics and green-screen (`#00FF00`) overlay maker (number counters, 3D map routes, bar chart races, timelines) with 1080p no-watermark export for NLE compositing.
  * [Fusion](https://www.blackmagicdesign.com/de/products/fusion) - Free node-based compositing software from Blackmagic Design.
  * [Natron](https://natron.fr/) - Open source node-based compositing software.
  * [Nuke](https://www.foundry.com/products/nuke) - Industry standard node-based compositing software by The Foundry, has a free version for non-commercial use.

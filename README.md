@@ -61,6 +61,7 @@ _Paid:_
 ## Learning resources
 
 _Blogs/Websites:_
+ * [AI Film & Video Tools](https://aifilmhq.com/) - Directory of AI tools for filmmaking, with tutorials and comparison guides.
  * [No Film School](http://nofilmschool.com/)
  * [Video Copilot](http://www.videocopilot.net/) - Visual effects tutorials, mostly for Adobe After Effects.
  
